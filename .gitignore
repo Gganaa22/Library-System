@@ -1,0 +1,16 @@
+# Maven
+target/
+
+# Metals
+.metals/
+.bloop/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
